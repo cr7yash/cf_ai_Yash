@@ -1,0 +1,17 @@
+{
+  "name": "multilingual-translation-service",
+  "version": "1.0.0",
+  "description": "Real-time multilingual translation service using Cloudflare Workers AI",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "dependencies": {
+    "@cloudflare/workers-types": "^4.20240512.0"
+  },
+  "devDependencies": {
+    "wrangler": "^3.60.0"
+  }
+}
