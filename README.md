@@ -34,13 +34,6 @@ A real-time translation service built on Cloudflare's edge computing platform, f
 - Provides clear guidance to use text input
 - Maintains professional user experience
 
-### 🚧 Coming Soon
-
-- **Full Voice Input**: Enhanced speech recognition with offline capabilities
-- **Real-time WebSocket**: Live translation sessions
-- **Session Persistence**: Save translation history across sessions
-- **Mobile Optimization**: Enhanced touch interface for mobile devices
-
 ## Architecture
 
 ### Components
